@@ -1,0 +1,44 @@
+﻿legacy\sgl_legado.py:19:5: C901 'SistemaGestaoLogistica.processar_pedido_entrega' is too complex (15)
+    def processar_pedido_entrega(
+    ^
+legacy\sgl_legado.py:45:80: E501 line too long (80 > 79 characters)
+            return {"status": "erro", "mensagem": "Peso ou distância inválidos"}
+                                                                               ^
+legacy\sgl_legado.py:65:80: E501 line too long (85 > 79 characters)
+                f"[ERRO] Modalidade {modalidade} desconhecida para CPF {cpf_cliente}"
+                                                                               ^
+legacy\sgl_legado.py:103:80: E501 line too long (86 > 79 characters)
+            "origem": f"{rua_origem}, {cidade_origem}-{estado_origem} ({cep_origem})",
+                                                                               ^
+legacy\sgl_legado.py:104:80: E501 line too long (91 > 79 characters)
+            "destino": f"{rua_destino}, {cidade_destino}-{estado_destino} ({cep_destino})",
+                                                                               ^
+legacy\sgl_legado.py:121:80: E501 line too long (96 > 79 characters)
+            f"[INFO] {datetime.datetime.now()} - Pedido {id_pedido} criado para {nome_cliente} "
+                                                                               ^
+legacy\sgl_legado.py:122:80: E501 line too long (89 > 79 characters)
+            f"(CPF: {cpf_cliente} | Email: {email_cliente}). Total: R$ {total_final:.2f}"
+                                                                               ^
+legacy\sgl_legado.py:125:80: E501 line too long (94 > 79 characters)
+        print(f"Enviando e-mail para {email_cliente}: Seu pedido {id_pedido} foi registrado!")
+                                                                               ^
+legacy\sgl_legado.py:129:5: C901 'SistemaGestaoLogistica.simular_cotacao_rapida' is too complex (11)
+    def simular_cotacao_rapida(self, peso_kg, distancia_km, estado_origem, estado_destino, modalidade):
+    ^
+legacy\sgl_legado.py:129:80: E501 line too long (103 > 79 characters)
+    def simular_cotacao_rapida(self, peso_kg, distancia_km, estado_origem, estado_destino, modalidade):
+                                                                               ^
+legacy\sgl_legado.py:163:80: E501 line too long (89 > 79 characters)
+        # BUG 2: Permite cancelar pedido já entregue sem bloquear ou estornar faturamento
+                                                                               ^
+legacy\sgl_legado.py:168:80: E501 line too long (98 > 79 characters)
+                    f"[STATUS] Pedido {id_pedido} (CPF {item['cpf']}) alterado para {novo_status}"
+                                                                               ^
+legacy\sgl_legado.py:180:80: E501 line too long (83 > 79 characters)
+        linhas.append(f"FATURAMENTO ACUMULADO: R$ {round(self.total_faturado, 2)}")
+                                                                               ^
+legacy\sgl_legado.py:192:16: W292 no newline at end of file
+    return temp               ^
+2     C901 'SistemaGestaoLogistica.processar_pedido_entrega' is too complex (15)
+11    E501 line too long (80 > 79 characters)
+1     W292 no newline at end of file

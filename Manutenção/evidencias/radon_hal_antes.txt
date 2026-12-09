@@ -1,0 +1,13 @@
+﻿legacy\sgl_legado.py:
+    h1: 9
+    h2: 115
+    N1: 85
+    N2: 168
+    vocabulary: 124
+    length: 253
+    calculated_length: 815.7606808715841
+    volume: 1759.4116665278796
+    difficulty: 6.573913043478261
+    effort: 11566.219303435451
+    time: 642.5677390797473
+    bugs: 0.5864705555092932

@@ -1,0 +1,12 @@
+﻿legacy\sgl_legado.py
+    M 19:4 SistemaGestaoLogistica.processar_pedido_entrega - C (16)
+    M 129:4 SistemaGestaoLogistica.simular_cotacao_rapida - C (12)
+    C 10:0 SistemaGestaoLogistica - B (7)
+    M 162:4 SistemaGestaoLogistica.atualizar_status_entrega - A (3)
+    F 188:0 calcular_rota_antiga_v1 - A (2)
+    M 173:4 SistemaGestaoLogistica.gerar_relatorio_financeiro_texto - A (2)
+    M 14:4 SistemaGestaoLogistica.__init__ - A (1)
+    M 183:4 SistemaGestaoLogistica.exportar_dados_json - A (1)
+
+8 blocks (classes, functions, methods) analyzed.
+Average complexity: B (5.5)

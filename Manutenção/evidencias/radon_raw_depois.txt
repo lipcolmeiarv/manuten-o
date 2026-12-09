@@ -1,0 +1,180 @@
+﻿src\sgl\__init__.py
+    LOC: 1
+    LLOC: 1
+    SLOC: 0
+    Comments: 0
+    Single comments: 1
+    Multi: 0
+    Blank: 0
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\application\fachada.py
+    LOC: 92
+    LLOC: 37
+    SLOC: 72
+    Comments: 0
+    Single comments: 8
+    Multi: 0
+    Blank: 12
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\application\servicos.py
+    LOC: 218
+    LLOC: 90
+    SLOC: 182
+    Comments: 0
+    Single comments: 12
+    Multi: 0
+    Blank: 24
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\application\__init__.py
+    LOC: 1
+    LLOC: 1
+    SLOC: 0
+    Comments: 0
+    Single comments: 1
+    Multi: 0
+    Blank: 0
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\domain\calculadores.py
+    LOC: 95
+    LLOC: 51
+    SLOC: 71
+    Comments: 0
+    Single comments: 6
+    Multi: 0
+    Blank: 18
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\domain\estrategias_frete.py
+    LOC: 157
+    LLOC: 94
+    SLOC: 108
+    Comments: 0
+    Single comments: 12
+    Multi: 0
+    Blank: 37
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\domain\excecoes.py
+    LOC: 29
+    LLOC: 15
+    SLOC: 7
+    Comments: 0
+    Single comments: 8
+    Multi: 0
+    Blank: 14
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\domain\lgpd.py
+    LOC: 43
+    LLOC: 24
+    SLOC: 20
+    Comments: 0
+    Single comments: 1
+    Multi: 8
+    Blank: 14
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 19%
+src\sgl\domain\modelos.py
+    LOC: 230
+    LLOC: 167
+    SLOC: 174
+    Comments: 0
+    Single comments: 18
+    Multi: 0
+    Blank: 38
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\domain\repositorios.py
+    LOC: 50
+    LLOC: 31
+    SLOC: 24
+    Comments: 0
+    Single comments: 11
+    Multi: 0
+    Blank: 15
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\domain\__init__.py
+    LOC: 1
+    LLOC: 1
+    SLOC: 0
+    Comments: 0
+    Single comments: 1
+    Multi: 0
+    Blank: 0
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\infrastructure\notificacoes.py
+    LOC: 42
+    LLOC: 27
+    SLOC: 27
+    Comments: 0
+    Single comments: 4
+    Multi: 0
+    Blank: 11
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\infrastructure\sqlite_repositorio.py
+    LOC: 239
+    LLOC: 94
+    SLOC: 217
+    Comments: 0
+    Single comments: 4
+    Multi: 0
+    Blank: 18
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+src\sgl\infrastructure\__init__.py
+    LOC: 1
+    LLOC: 1
+    SLOC: 0
+    Comments: 0
+    Single comments: 1
+    Multi: 0
+    Blank: 0
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+** Total **
+    LOC: 1199
+    LLOC: 634
+    SLOC: 902
+    Comments: 0
+    Single comments: 88
+    Multi: 8
+    Blank: 201
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 1%

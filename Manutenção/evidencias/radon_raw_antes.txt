@@ -1,0 +1,24 @@
+﻿legacy\sgl_legado.py
+    LOC: 192
+    LLOC: 113
+    SLOC: 157
+    Comments: 10
+    Single comments: 10
+    Multi: 2
+    Blank: 23
+    - Comment Stats
+        (C % L): 5%
+        (C % S): 6%
+        (C + M % L): 6%
+** Total **
+    LOC: 192
+    LLOC: 113
+    SLOC: 157
+    Comments: 10
+    Single comments: 10
+    Multi: 2
+    Blank: 23
+    - Comment Stats
+        (C % L): 5%
+        (C % S): 6%
+        (C + M % L): 6%
