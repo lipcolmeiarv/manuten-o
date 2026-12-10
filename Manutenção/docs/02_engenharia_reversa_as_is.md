@@ -55,7 +55,7 @@ Resumo exato obtido:
 - **Radon Maintainability Index:** **A (43.36)**
 - **Radon Raw Metrics:** `LOC: 192` | `LLOC: 113` | `SLOC: 157` | `Comments: 10` | `Multi: 2` | `Blank: 23`
 - **Radon Halstead:** Volume `1759.41`, Dificuldade `6.57`, Esforço `11566.22`, Bugs estimados `0.59`
-- **Flake8:** **12 apontamentos** (`11 E501 line too long > 79 chars`, `1 W292 no newline at end of file`).
+- **Flake8:** **14 apontamentos** (`2 C901 too complex` — `processar_pedido_entrega` [15] e `simular_cotacao_rapida` [11], `11 E501 line too long > 79 chars`, `1 W292 no newline at end of file`).
 - **Cobertura de testes inicial:** `0%` (nenhum teste automatizado existente no legado).
 
 ---
