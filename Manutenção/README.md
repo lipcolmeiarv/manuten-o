@@ -5,6 +5,7 @@ Projeto de Manutenção e Evolução de Software contendo a preservação integr
 ## Estrutura do Projeto
 
 - [legacy/sgl_legado.py](legacy/sgl_legado.py) — Cópia integral e inalterada do sistema legado original.
+- [.flake8](.flake8) — Configuração do linter Flake8 (`max-line-length = 79`, `max-complexity = 10`).
 - `src/sgl/` — Sistema refatorado em arquitetura em camadas:
   - `domain/` — Entidades, Value Objects, máquina de estados, estratégias de frete (`DRONE_URBANO` inclusive), mascaramento LGPD, calculadores e portas (`PedidoRepository`, `LoggerPort`, `NotificadorPort`).
   - `application/` — Casos de uso (`ServicoPedidos`, `ServicoCotacao`, `ServicoRelatorios`) e fachada (`SistemaGestaoLogistica`).
@@ -34,3 +35,8 @@ flake8 src tests
 radon cc src -a -s
 radon mi src -s
 ```
+
+## Autores
+
+- Luiz Felipe Barboza
+- João Vitor Medeiros
